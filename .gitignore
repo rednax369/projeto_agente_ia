@@ -1,0 +1,17 @@
+# Ambiente virtual e dependências locais
+env_agente/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs e temp
+*.log
+.env
+
+# Ollama (local)
+*.ollama
